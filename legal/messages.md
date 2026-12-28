@@ -2,7 +2,7 @@
 
 Last changed 28 December 2026
 
-Pathetic never asks for your email address and sends no emails, so there is no list to unsubscribe from.
+flw never asks for your email address and sends no emails, so there is no list to unsubscribe from.
 
 ## Notifications from websites
 

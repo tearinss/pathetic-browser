@@ -2,7 +2,7 @@
 
 Last changed 28 December 2026
 
-Pathetic should work for everyone, including with a keyboard only or a screen reader.
+flw should work for everyone, including with a keyboard only or a screen reader.
 
 ## What it does
 
@@ -21,4 +21,4 @@ Pathetic should work for everyone, including with a keyboard only or a screen re
 
 ## Known limits
 
-Colours you pick yourself can lower contrast. Websites decide how accessible their own pages are. If something in Pathetic is hard to use, please [report it](https://github.com/tearinss/pathetic-browser/issues).
+Colours you pick yourself can lower contrast. Websites decide how accessible their own pages are. If something in flw is hard to use, please [report it](https://github.com/tearinss/pathetic-browser/issues).

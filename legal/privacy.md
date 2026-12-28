@@ -2,11 +2,11 @@
 
 Last changed 28 December 2026
 
-Pathetic has no accounts, no analytics, no ads and no server that collects anything about you. What you do in it stays on your PC, apart from the connections listed here.
+flw has no accounts, no analytics, no ads and no server that collects anything about you. What you do in it stays on your PC, apart from the connections listed here.
 
 ## Kept on your PC
 
-Pathetic saves these in its own folder so it can work. The maker of Pathetic can’t see any of it.
+flw saves these in its own folder so it can work. The maker of flw can’t see any of it.
 
 - History, bookmarks, read later, notes, to-do, tab sets, open tabs and the list of downloads
 - Settings, shortcuts, your own pictures, and the choices you made for websites, such as camera access
@@ -15,7 +15,7 @@ Pathetic saves these in its own folder so it can work. The maker of Pathetic can
 
 Apart from passwords, these files are not encrypted, so someone who can use your Windows account could read them. Incognito windows keep no history, and their cookies are erased when you close them.
 
-## Connections Pathetic makes itself
+## Connections flw makes itself
 
 Every connection shows the other side your internet address, as all connections do.
 
@@ -44,8 +44,8 @@ Because the maker holds none of your data, there is nothing to request from them
 
 ## Not shared, not sold
 
-Pathetic doesn’t sell or share data, because it doesn’t receive any. No crash reports are sent.
+flw doesn’t sell or share data, because it doesn’t receive any. No crash reports are sent.
 
 ## Changes
 
-A new version of this policy arrives with an update and is listed in What’s new. If Pathetic ever wants to send something new, it will ask first.
+A new version of this policy arrives with an update and is listed in What’s new. If flw ever wants to send something new, it will ask first.

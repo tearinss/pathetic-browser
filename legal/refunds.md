@@ -2,11 +2,11 @@
 
 Last changed 28 December 2026
 
-Pathetic is free. It has no price, no subscription, no trial that turns into a payment and no hidden fees, so there is nothing to refund.
+flw is free. It has no price, no subscription, no trial that turns into a payment and no hidden fees, so there is nothing to refund.
 
 ## If someone asks you to pay
 
-Pathetic never asks for money or card details. If someone charges you for it, they are not its maker: ask your bank or card provider about getting the money back.
+flw never asks for money or card details. If someone charges you for it, they are not its maker: ask your bank or card provider about getting the money back.
 
 ## Things you buy on websites
 

@@ -2,7 +2,7 @@
 
 Last changed 28 December 2026
 
-Pathetic is built with other people’s work. Thank you to all of them. The full licence texts are at the end of this page.
+flw is built with other people’s work. Thank you to all of them. The full licence texts are at the end of this page.
 
 ## Software
 
@@ -20,12 +20,12 @@ Pathetic is built with other people’s work. Thank you to all of them. The full
 
 ## Fonts and icons
 
-- Goldman, Onest, Michroma, Orbitron, Syne and Pixelify Sans (SIL Open Font License 1.1)
+- Goldman, Kaushan Script, Onest, Michroma, Orbitron, Syne and Pixelify Sans (SIL Open Font License 1.1)
 - [Lucide](https://lucide.dev) icons (ISC)
 - [Simple Icons](https://simpleicons.org) (CC0). The logos belong to their brands
 
 ## Pictures
 
-Pathetic uses no stock photos. The girl on the home page and in the logo is an original character, drawn for Pathetic with the help of AI. If you own the rights to a picture used here and want it credited or removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
+flw uses no stock photos. The photo on the home page is used with permission. The logo follows the lettering on it. If the photo is yours and you want to be credited, or want it removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
 
 Pictures you add yourself stay on your PC. Only use ones you are allowed to use.
