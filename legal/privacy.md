@@ -15,6 +15,10 @@ flw saves these in its own folder so it can work. The maker of flw can’t see a
 
 Apart from passwords, these files are not encrypted, so someone who can use your Windows account could read them. Incognito windows keep no history, and their cookies are erased when you close them.
 
+## Bookmarks from another browser
+
+When you press Import on the Bookmarks page, flw looks for the bookmark files of other browsers on this PC. It only reads them, copies the ones you choose, and sends nothing anywhere. It never does this by itself.
+
 ## Connections flw makes itself
 
 Every connection shows the other side your internet address, as all connections do.
