@@ -21,7 +21,7 @@ Every connection shows the other side your internet address, as all connections 
 
 - Google, as you type, only if you allowed search suggestions. What you type in the search box and address bar is sent without your Google cookies. Never in incognito
 - GitHub, shortly after opening and every few hours, to look for a new version. You can turn this off in What’s new
-- GitHub, every few days, for fresh block lists. You can turn this off in Privacy
+- GitHub, once a day for the list of dangerous sites and every few days for block lists. Addresses you open are checked on your PC, never sent. You can turn this off in Privacy
 - Google, for a spelling dictionary, if one is needed for your language
 - Websites you point at, so they open sooner. You can turn this off in Performance
 

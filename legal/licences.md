@@ -14,6 +14,7 @@ flw is built with other people’s work. Thank you to all of them. The full lice
 
 ## Block lists
 
+- [HaGeZi’s threat feeds and fake shops](https://github.com/hagezi/dns-blocklists) (GPL 3.0)
 - [EasyList, EasyList Cookie and EasyPrivacy](https://easylist.to) (GPL 3.0 or CC BY-SA 3.0)
 - [uBlock Origin’s filters](https://github.com/uBlockOrigin/uAssets) (GPL 3.0)
 - [Peter Lowe’s list](https://pgl.yoyo.org/adservers/)
