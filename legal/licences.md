@@ -26,6 +26,6 @@ flw is built with other people’s work. Thank you to all of them. The full lice
 
 ## Pictures
 
-flw uses no stock photos. The photo on the home page is used with permission. The logo follows the lettering on it. If the photo is yours and you want to be credited, or want it removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
+flw uses no stock photos. The photo on the home page is used with permission. The logo is made from it. If the photo is yours and you want to be credited, or want it removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
 
 Pictures you add yourself stay on your PC. Only use ones you are allowed to use.
