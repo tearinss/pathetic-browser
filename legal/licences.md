@@ -26,6 +26,6 @@ Pathetic is built with other people’s work. Thank you to all of them. The full
 
 ## Pictures
 
-Pathetic uses no stock photos. The girl on the home page and in the logo was supplied by the maker of Pathetic. If you own the rights to a picture used here and want it credited or removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
+Pathetic uses no stock photos. The girl on the home page and in the logo is an original character, drawn for Pathetic with the help of AI. If you own the rights to a picture used here and want it credited or removed, [say so here](https://github.com/tearinss/pathetic-browser/issues).
 
 Pictures you add yourself stay on your PC. Only use ones you are allowed to use.
