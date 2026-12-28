@@ -19,7 +19,7 @@ flw is a small, independent browser built on Chromium. Until version 3 it was ca
 flw is offered as it is. It can have faults, and it may stop being updated.
 
 - Blockers miss some ads and trackers, and sometimes break a page
-- The dangerous site warning only knows sites that were already reported, so a new scam can get through
+- The dangerous site and look-alike warnings can’t catch every scam, and can be wrong about a site
 - Incognito doesn’t hide you from websites, your school or work, or your internet provider
 - Saved data can be lost, so keep a backup of anything important
 
